@@ -1,6 +1,6 @@
 # CaPFAS
 
-CaPFAS (Comprehensive Analysis of PFAS) is an integrated platform for comprehensive PFAS screening aligned with the OECD definition, comprising an interpretable multimodal neural network and a downstream structural annotation module.
+CaPFAS (Comprehensive Analysis of PFAS) is an integrated platform for comprehensive PFAS screening aligned with the OECD definition, comprising an interpretable multi-feature neural network and a downstream structural annotation module.
 
 This repository provides the implementation of the CaPFAS model and the executable platform, including data preprocessing, feature engineering, model training, model interpretation, PFAS screening workflows, and result visualization. The source files and Python scripts for figure generation are provided to facilitate the reproduction of figures presented in the manuscript.
 
@@ -133,7 +133,7 @@ This module is used for MS feature extraction and preprocessing.
 This module performs candidate screening.
 
 - **Filtering method**
-  - **PFAS ML** (default): the multimodal CaPFAS model developed in this work.
+  - **PFAS ML** (default): the multi-feature CaPFAS model developed in this work.
   - Traditional screening methods are also available, including:
     - Mass defect filtering
     - Diagnostic fragment ion filtering
