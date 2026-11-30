@@ -183,9 +183,9 @@ After the analysis is completed, the specified output directory will contain the
 
 ### Further Processing and Manual Review
 
-The subsequent processing of Level 2 identification results can follow the example scripts provided in the Code for Level2a Identification (Example of Manual Workflow) directory. This directory also includes the input data required for Step 3, which involves manual MS/MS spectrum review.
+The subsequent processing of identification results can follow the example scripts for Level 2a identification provided in the Code for Level2a Identification (Example of Manual Workflow) directory. These scripts demonstrate feature filtering and extraction of detailed compound identification information. Other data processing steps, such as adduct annotation, in-source fragmentation analysis, and blank subtraction, can be performed as needed according to the specific characteristics and requirements of the dataset.
 
-The manual MS/MS spectrum review script is provided to facilitate the verification of compound identification results. Since similarity-based matching algorithms have inherent limitations and may introduce false-positive identifications, manual inspection of the sample and reference MS/MS spectra is recommended to improve identification reliability.
+This directory also includes the input data and script required for Step 3 (manual MS/MS spectrum review). The manual review script facilitates the verification of compound identification results. Since similarity-based matching algorithms have inherent limitations and may introduce false-positive identifications, manual inspection of the sample and reference MS/MS spectra is recommended to improve identification reliability.
 
 <img width="955" height="544" alt="Figure_1" src="https://github.com/user-attachments/assets/de218bce-7ee9-457a-9889-19fdcd574744" />
 
