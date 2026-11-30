@@ -181,6 +181,9 @@ After the analysis is completed, the specified output directory will contain the
   
 - **level4_details/, level3_details/, and level2_details/**: Contain detailed identification information corresponding to the respective identification levels. Each CSV file records the detailed results for an individual feature.
 
+### Further Processing and Manual Review
+
+The subsequent processing of Level 2 identification results can follow the example scripts provided in the Code for Level2a Identification (Example of Manual Workflow) directory. The corresponding Step 3 input data are also provided in this directory as an example.
 ---
 
 ## Release
