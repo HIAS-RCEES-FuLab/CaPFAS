@@ -183,7 +183,12 @@ After the analysis is completed, the specified output directory will contain the
 
 ### Further Processing and Manual Review
 
-The subsequent processing of Level 2 identification results can follow the example scripts provided in the Code for Level2a Identification (Example of Manual Workflow) directory. The corresponding Step 3 input data are also provided in this directory as an example.
+The subsequent processing of Level 2 identification results can follow the example scripts provided in the Code for Level2a Identification (Example of Manual Workflow) directory. This directory also includes the input data required for Step 3, which involves manual MS2 spectrum review.
+
+A manual MS2 spectrum review script is provided to facilitate the verification of compound identification results. Since similarity-based matching algorithms have inherent limitations and may introduce false-positive identifications, manual inspection of the sample and reference MS2 spectra is recommended to improve identification reliability.
+
+<img width="955" height="544" alt="Figure_1" src="https://github.com/user-attachments/assets/de218bce-7ee9-457a-9889-19fdcd574744" />
+
 ---
 
 ## Release
