@@ -187,7 +187,7 @@ The subsequent processing of identification results can follow the example scrip
 
 This directory also includes the input data and script required for Step 3 (manual MS/MS spectrum review). The manual review script facilitates the verification of compound identification results. Since similarity-based matching algorithms have inherent limitations and may introduce false-positive identifications, manual inspection of the sample and reference MS/MS spectra is recommended to improve identification reliability.
 
-<img width="955" height="544" alt="Figure_1" src="https://github.com/user-attachments/assets/de218bce-7ee9-457a-9889-19fdcd574744" />
+<img width="618" height="362" alt="Figure_1" src="https://github.com/user-attachments/assets/de218bce-7ee9-457a-9889-19fdcd574744" />
 
 ---
 
