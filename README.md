@@ -205,3 +205,7 @@ The release includes:
 After downloading and extracting the Release package, convert the raw mass spectrometry files into mzML format using MSConvert before analysis. The following workflow illustrates the steps for launching the CaPFAS executable platform.
 
 <img width="604" height="381" alt="image" src="https://github.com/user-attachments/assets/7eafa531-23ec-4efe-b813-b0ff6f73cb4e" />
+
+## Note
+
+If the application unexpectedly closes during analysis, this may be caused by excessive memory consumption when processing a large number of mass spectra simultaneously. The feature extraction process generates high-dimensional matrices using a 0.01 Da binning strategy. The resulting feature matrices require approximately 0.89 MB of memory per spectrum, excluding intermediate data and other memory overhead. Consequently, processing a large number of spectra at once may exceed the available system memory and cause the application to crash. In such cases, we recommend dividing the input data into smaller batches for analysis.
