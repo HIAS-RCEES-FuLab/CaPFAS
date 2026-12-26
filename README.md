@@ -27,7 +27,7 @@ The spectral databases used in this project include:
 
 - **GNPS Spectral Libraries**
   - Available at:
-  - https://external.gnps2.org/gnpslibrary
+  - https://library.gnps2.org
 
 - **MoNA (MassBank of North America)**
   - Available at:
