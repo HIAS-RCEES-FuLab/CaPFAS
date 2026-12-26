@@ -10,10 +10,11 @@ dirs = [
     r"GNPS"
 ]
 
-
 def canonicalize_smiles(smiles):
     """
-    SMILES convert to Canonical SMILES
+    Convert SMILES to Canonical SMILES.
+    Set isomericSmiles=False to remove stereochemical information.
+    Set isomericSmiles=True to retain stereochemical information.
     """
     try:
         if pd.isna(smiles) or str(smiles).strip() == "":
