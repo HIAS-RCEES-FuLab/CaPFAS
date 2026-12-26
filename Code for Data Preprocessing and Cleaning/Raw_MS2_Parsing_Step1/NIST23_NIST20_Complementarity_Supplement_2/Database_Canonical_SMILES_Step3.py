@@ -1,6 +1,11 @@
 import os
 import pandas as pd
 
+# ==========================
+# Compare compounds between NIST23 and NIST20.
+# Structural matching is performed using Canonical SMILES or InChIKey.
+# ==========================
+
 dirs = {
     "NIST23": r"NIST23_processed",
     "NIST20": r"NIST20"
