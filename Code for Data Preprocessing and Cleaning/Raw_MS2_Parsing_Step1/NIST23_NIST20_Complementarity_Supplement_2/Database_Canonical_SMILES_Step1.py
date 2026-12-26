@@ -21,7 +21,7 @@ def canonicalize_smiles(smiles):
         mol = Chem.MolFromSmiles(str(smiles))
         if mol is None:
             return ""
-        return Chem.MolToSmiles(mol, canonical=True)
+        return Chem.MolToSmiles(mol, canonical=True, isomericSmiles=False)
     except Exception:
         return ""
 
