@@ -1,5 +1,5 @@
 import os
-import glob
+import re
 import pandas as pd
 
 # ===============================
@@ -21,17 +21,16 @@ df.insert(0, "Row_Number", range(1, len(df) + 1))
 # ===============================
 # Retain rows with corresponding feature files
 # ===============================
-keep_indices = []
-for i in range(len(df)):
-    row_num = df.iloc[i]["Row_Number"]
-    pattern = os.path.join(details_dir, f"feature_{row_num}_mz*.csv")
-    if glob.glob(pattern):
-        keep_indices.append(i)
+existing_rows = {
+    int(match.group(1))
+    for filename in os.listdir(details_dir)
+    if (match := re.match(r"feature_(\d+)_mz.*\.csv$", filename))
+}
 
 # ===============================
 # Save filtered results
 # ===============================
-df_filtered = df.iloc[keep_indices].copy()
+df_filtered = df[df["Row_Number"].isin(existing_rows)].copy()
 df_filtered.to_csv(output_csv, index=False, encoding="utf-8-sig")
 
 print(f"Original rows: {len(df)}")
